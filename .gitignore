@@ -27,7 +27,7 @@ playground.xcworkspace
 .DS_Store
 .AppleDouble
 .LSOverride
-Icon?
+# Do not use Icon? — it also matches Icons/icons directories on case-insensitive FS.
 ._*
 
 # Signing, certificates, provisioning (never commit)
@@ -67,6 +67,7 @@ fastlane/screenshots/**/*.png
 fastlane/test_output
 fastlane/.env
 fastlane/.env.*
+!fastlane/.env.example
 
 # Export / packaging leftovers
 ExportOptions.plist
