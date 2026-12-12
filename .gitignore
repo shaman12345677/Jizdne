@@ -1,9 +1,92 @@
-# Xcode
+# Xcode / build
 xcuserdata/
+*.xcuserstate
+*.xcuserdata
 *.hmap
 *.ipa
 *.dSYM.zip
 *.dSYM
-.DS_Store
+DerivedData/
+build/
+Build/
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
 *.xcodeproj/xcuserdata/
 *.xcworkspace/xcuserdata/
+timeline.xctimeline
+playground.xcworkspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Signing, certificates, provisioning (never commit)
+*.p12
+*.p8
+*.pem
+*.cer
+*.certSigningRequest
+*.mobileprovision
+*.provisionprofile
+*.keychain
+*.keychain-db
+
+# Secrets and local env (never commit)
+.env
+.env.*
+!.env.example
+*.env
+Secrets.xcconfig
+**/Secrets.xcconfig
+*Secret*.xcconfig
+!*.xcconfig.example
+GoogleService-Info.plist
+**/GoogleService-Info.plist
+AuthKey_*.p8
+*.jks
+credentials.json
+**/credentials.json
+api-keys.json
+secrets.json
+local.properties
+
+# Fastlane / CI local
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+fastlane/.env
+fastlane/.env.*
+
+# Export / packaging leftovers
+ExportOptions.plist
+Packaging.log
+DistributionSummary.plist
+*.xcarchive
+
+# Swift Package Manager (local checkouts / workspace clutter)
+.swiftpm/
+.build/
+.spm/
+
+# CocoaPods / Carthage (if added later)
+Pods/
+Carthage/Build/
+Carthage/Checkouts/
+
+# IDEs / tools
+*.swp
+*~
+.idea/
+.vscode/
+*.orig
